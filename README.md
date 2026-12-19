@@ -134,10 +134,6 @@ Positioning, content and community for AI and web3 products, so what gets built 
 
 <img src="https://streak-stats.demolab.com?user=heymundraa&theme=transparent&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7&sideLabels=9aa5b1&currStreakNum=9aa5b1&sideNums=9aa5b1&dates=6b7683&hide_border=true" alt="GitHub streak" width="70%"/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=heymundraa&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
-
 </div>
 
 ## 🤝 Let's build something
