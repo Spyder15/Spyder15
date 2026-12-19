@@ -134,10 +134,6 @@ Positioning, content and community for AI and web3 products, so what gets built 
 
 <img src="https://github-profile-trophy.vercel.app/?username=heymundraa&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=heymundraa&bg_color=0f2027&color=4fc3f7&line=4fc3f7&point=ffffff&area=true&area_color=2c5364&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="Contribution activity" width="100%"/>
-
 </div>
 
 ## 🤝 Let's build something
