@@ -16,33 +16,14 @@
 
 I turn AI ideas into production-ready products, from LLM apps and AI agents to secure, scalable backends. 🚀
 
-Hi, I'm **Priyanshu Mundra**, an AI, Backend & Blockchain Engineer who also does marketing.
-Most AI projects never make it past the demo. I build the ones that do: intelligent systems that are fast, secure and ready for real users from day one.
+I'm an AI, Backend & Blockchain Engineer who also does marketing. Most AI projects never make it past the demo. I build the ones that do, and I help get them seen.
 
-I build AI agents and the backends behind them, and I lead the engineering that gets them into production. I've worked as a Team Lead and SDE II, shipping LLM apps with the OpenAI and Anthropic SDKs, designing RAG and embedding pipelines, and cutting operational cost by 70% by moving workloads to self-hosted infrastructure.
+- 🤖 **AI Agents & LLM Apps:** RAG pipelines, automation and AI copilots
+- ⚙️ **Scalable Backends:** Node.js, TypeScript and Python APIs
+- 🔗 **Blockchain:** smart contracts and secure Web3 systems
+- 📣 **Marketing & Growth:** positioning, content and community, including **@CryptoSynHQ**
 
-I'm just as focused on getting products seen. I handle marketing and growth alongside the code: positioning, content and community around AI agents, emerging tech and trading, including **@CryptoSynHQ**. I like owning the whole loop, from architecture to launch to the people using it.
-
-Before agents took over my work, I spent years deep in web3: Solidity and Rust smart contracts, DeFi protocols, ERC-20/721/1155 delivery, and a Layer 1 chain with its native wallet. That's where I picked up the habits I still build with today: secure by default, reliable under load, and a bit obsessed with how the product feels to use.
-
-**What I build**
-
-- 🤖 **AI Agents & LLM Apps:** RAG pipelines, automation workflows and AI copilots that solve real business problems
-- ⚙️ **Scalable Backends:** high-performance APIs and distributed systems with Node.js, TypeScript and Python
-- 🔗 **Blockchain Infrastructure:** smart contracts and secure Web3 systems
-- ☁️ **Cloud & DevOps:** system design and deployment that scales with you
-- 📣 **Marketing & Growth:** positioning, content and community so the product gets seen, not just shipped
-
-**Why work with me**
-
-- ✔ End-to-end ownership, from architecture to deployment
-- ✔ Security, performance and clean code come first
-- ✔ I talk business outcomes, not just tech jargon
-- ✔ I build the product and help market it, so the two work together
-
-I also share content and marketing insights on AI agents, emerging tech and what's next in the industry. Follow along if that's your thing.
-
-📩 Building something at the intersection of AI, backend, Web3 or marketing? Let's talk. DM me anytime.
+📩 Building something at the intersection of AI, backend, Web3 or marketing? DM me anytime.
 
 ```ts
 const priyanshu = {
