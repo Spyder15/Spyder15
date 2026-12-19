@@ -45,8 +45,9 @@ const priyanshu = {
 ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-6A1B9A?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-00897B?style=flat-square)
 
-Retrieval and prompt pipelines, embedding pipelines, self-hosted model serving and LLM assistants
+AI agents, RAG pipelines, prompt and embedding pipelines, automation workflows, self-hosted model serving and LLM assistants
 
 </td>
 <td width="50%" valign="top">
@@ -63,7 +64,7 @@ DeFi and AMM protocols, NFT contracts, escrow, staking and an L1 chain
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 **🖥️ Full-Stack and Backend**
 
@@ -74,6 +75,21 @@ DeFi and AMM protocols, NFT contracts, escrow, staking and an L1 chain
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+APIs and distributed systems, payments, cloud deployment and system design
+
+</td>
+<td width="50%" valign="top">
+
+**📣 Marketing and Growth**
+
+![Content](https://img.shields.io/badge/Content-E4405F?style=flat-square)
+![Community](https://img.shields.io/badge/Community-5865F2?style=flat-square)
+![Growth](https://img.shields.io/badge/Growth-00897B?style=flat-square)
+![Positioning](https://img.shields.io/badge/Positioning-FF6F00?style=flat-square)
+![Social Media](https://img.shields.io/badge/Social_Media-1DA1F2?style=flat-square)
+
+Positioning, content and community for AI and web3 products, so what gets built also gets seen
 
 </td>
 </tr>
