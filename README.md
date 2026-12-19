@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&stroke=4fc3f7&strokeWidth=1&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Marketer%20%C2%B7%20Building%20the%20Future&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&stroke=4fc3f7&strokeWidth=1&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Marketer%20%C2%B7%20Building%20the%20Future&descAlignY=62&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/priyanshu-mundra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mundrapriyanshu15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -9,6 +9,10 @@
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F+Marketer+%F0%9F%93%A3;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech" alt="Typing SVG"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,rust,solidity,mongodb,redis,gcp&perline=10&theme=dark" alt="Tech stack"/>
 
 </div>
 
