@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/priyanshu-mundra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mundrapriyanshu15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Spyder15/Priyanshu-Mundra-Portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/heymundraa/Priyanshu-Mundra-Portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/>
 
@@ -119,9 +119,9 @@ Positioning, content and community for AI and web3 products, so what gets built 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Crypto Flow Radar](https://github.com/Spyder15/crypto-flow-radar)** | Binance perps scanner with trend confirmation, an EMA screener, sector flow and fair-value-gap levels | `JavaScript` |
-| **[Qripto](https://github.com/Spyder15/Qripto)** | Scan any UPI QR and pay in USDC. On-chain escrow and staked liquidity providers, merchant gets INR | `Solidity` |
-| **[Nexus Graph](https://github.com/Spyder15/nexus-graph-app)** | Graph-backed expert and collaboration finder on CognoDB (openCypher over Bolt) | `JavaScript` |
+| **[Crypto Flow Radar](https://github.com/heymundraa/crypto-flow-radar)** | Binance perps scanner with trend confirmation, an EMA screener, sector flow and fair-value-gap levels | `JavaScript` |
+| **[Qripto](https://github.com/heymundraa/Qripto)** | Scan any UPI QR and pay in USDC. On-chain escrow and staked liquidity providers, merchant gets INR | `Solidity` |
+| **[Nexus Graph](https://github.com/heymundraa/nexus-graph-app)** | Graph-backed expert and collaboration finder on CognoDB (openCypher over Bolt) | `JavaScript` |
 | **ZebraSwap** | DeFi DEX and AMM: liquidity pools, yield and swap logic | `Solidity` |
 | **PolluxChain & Polink Wallet** | Layer 1 architecture and the backend for its native wallet | `Node.js` `Redis` |
 | **AI Customer-Support Chatbot** | LLM assistant with intent handling and context-aware responses | `LLM` `React` |
@@ -140,8 +140,8 @@ Positioning, content and community for AI and web3 products, so what gets built 
 ## 📊 GitHub stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Spyder15&show_icons=true&theme=transparent&title_color=4fc3f7&icon_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="GitHub stats" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Spyder15&layout=compact&theme=transparent&title_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="Most used languages" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=heymundraa&show_icons=true&theme=transparent&title_color=4fc3f7&icon_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="GitHub stats" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=heymundraa&layout=compact&theme=transparent&title_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="Most used languages" width="49%"/>
 </div>
 
 ## 🤝 Let's build something
@@ -152,7 +152,7 @@ Always up for AI agents, automation, trading tools, marketing and web3 x AI work
 
 📫 **mundrapriyanshu15@gmail.com** · [LinkedIn](https://www.linkedin.com/in/priyanshu-mundra)
 
-<img src="https://komarev.com/ghpvc/?username=Spyder15&color=4fc3f7&style=flat-square&label=Profile+views"/>
+<img src="https://komarev.com/ghpvc/?username=heymundraa&color=4fc3f7&style=flat-square&label=Profile+views"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
