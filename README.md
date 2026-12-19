@@ -93,6 +93,26 @@ Positioning, content and community for AI and web3 products, so what gets built 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🌐 Chains I've shipped on**
+
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Polygon](https://img.shields.io/badge/Polygon-8247E5?style=flat-square&logo=polygon&logoColor=white)
+![zkSync](https://img.shields.io/badge/zkSync-4E529A?style=flat-square)
+![Aptos](https://img.shields.io/badge/Aptos-000000?style=flat-square)
+![Sui](https://img.shields.io/badge/Sui-4DA2FF?style=flat-square)
+![NEAR](https://img.shields.io/badge/NEAR-000000?style=flat-square&logo=near&logoColor=white)
+![Starknet](https://img.shields.io/badge/Starknet-EC796B?style=flat-square)
+![Fuel](https://img.shields.io/badge/Fuel-00F58C?style=flat-square)
+![Avail](https://img.shields.io/badge/Avail-3CA3FC?style=flat-square)
+![Core](https://img.shields.io/badge/Core_DAO-FF9211?style=flat-square)
+![Mantra](https://img.shields.io/badge/Mantra-FF3E3E?style=flat-square)
+![Somnia](https://img.shields.io/badge/Somnia-FF6B9D?style=flat-square)
+
+</td>
+</tr>
 </table>
 
 ## 🚀 Stuff I'm proud of
