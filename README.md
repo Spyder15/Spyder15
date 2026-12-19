@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Building%20the%20Future&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Marketer%20%C2%B7%20Building%20the%20Future&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/priyanshu-mundra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mundrapriyanshu15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech;%40CryptoSynHQ" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F+Marketer+%F0%9F%93%A3;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech;%40CryptoSynHQ" alt="Typing SVG"/>
 
 </div>
 
@@ -16,7 +16,7 @@
 
 I turn AI ideas into production-ready products, from LLM apps and AI agents to secure, scalable backends. 🚀
 
-Hi, I'm **Priyanshu Mundra**, an AI, Backend & Blockchain Engineer.
+Hi, I'm **Priyanshu Mundra**, an AI, Backend & Blockchain Engineer who also does marketing.
 Most AI projects never make it past the demo. I build the ones that do: intelligent systems that are fast, secure and ready for real users from day one.
 
 **What I build**
@@ -25,24 +25,26 @@ Most AI projects never make it past the demo. I build the ones that do: intellig
 - ⚙️ **Scalable Backends:** high-performance APIs and distributed systems with Node.js, TypeScript and Python
 - 🔗 **Blockchain Infrastructure:** smart contracts and secure Web3 systems
 - ☁️ **Cloud & DevOps:** system design and deployment that scales with you
+- 📣 **Marketing & Growth:** positioning, content and community so the product gets seen, not just shipped
 
 **Why work with me**
 
 - ✔ End-to-end ownership, from architecture to deployment
 - ✔ Security, performance and clean code come first
 - ✔ I talk business outcomes, not just tech jargon
+- ✔ I build the product and help market it, so the two work together
 
-I also share insights on AI agents, emerging tech and what's next in the industry. Follow along if that's your thing.
+I also share content and marketing insights on AI agents, emerging tech and what's next in the industry. Follow along if that's your thing.
 
-📩 Building something at the intersection of AI, backend or Web3? Let's talk. DM me anytime.
+📩 Building something at the intersection of AI, backend, Web3 or marketing? Let's talk. DM me anytime.
 
 ```ts
 const priyanshu = {
-  role:   "Developer and Trader, building the future of AI agents",
-  focus:  ["AI agents", "LLMs and automation", "emerging tech", "trading tools", "DeFi and smart contracts"],
+  role:   "Developer, Trader and Marketer, building the future of AI agents",
+  focus:  ["AI agents", "LLMs and automation", "emerging tech", "trading tools", "marketing and growth", "DeFi and smart contracts"],
   roots:  ["Solidity", "Node.js", "payments", "multi-chain dApps"],
   edu:    "B.Tech CSE, Lovely Professional University",
-  openTo: ["AI agents", "automation", "web3 x AI"],
+  openTo: ["AI agents", "automation", "web3 x AI", "marketing"],
 };
 ```
 
@@ -134,7 +136,7 @@ B.Tech in Computer Science & Engineering at Lovely Professional University. Fran
 
 ## 🤝 Let's build something
 
-Always up for AI agents, automation, trading tools and web3 x AI work. Find me at **@CryptoSynHQ**.
+Always up for AI agents, automation, trading tools, marketing and web3 x AI work. Find me at **@CryptoSynHQ**.
 
 <div align="center">
 
