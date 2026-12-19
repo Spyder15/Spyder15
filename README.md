@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F+Marketer+%F0%9F%93%A3;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech;%40CryptoSynHQ" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F+Marketer+%F0%9F%93%A3;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech" alt="Typing SVG"/>
 
 </div>
 
@@ -16,7 +16,7 @@
 
 I build AI agents, LLM apps and the backends behind them. I've worked as a Team Lead and SDE II, shipping RAG pipelines with the OpenAI and Anthropic SDKs and cutting operational cost by 70%.
 
-I also do marketing and growth: positioning, content and community around AI agents, emerging tech and trading, including **@CryptoSynHQ**. I like owning the whole loop, from architecture to launch.
+I also do marketing and growth: positioning, content and community around AI agents, emerging tech and trading. I like owning the whole loop, from architecture to launch.
 
 Before agents took over my work, I spent years in web3: smart contracts, DeFi protocols and a Layer 1 chain. That's where I picked up the habits I still build with: secure by default, and a bit obsessed with how the product feels to use.
 
@@ -120,7 +120,7 @@ B.Tech in Computer Science & Engineering at Lovely Professional University. Fran
 
 ## 🤝 Let's build something
 
-Always up for AI agents, automation, trading tools, marketing and web3 x AI work. Find me at **@CryptoSynHQ**.
+Always up for AI agents, automation, trading tools, marketing and web3 x AI work.
 
 <div align="center">
 
