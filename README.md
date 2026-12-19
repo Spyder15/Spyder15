@@ -137,10 +137,6 @@ Positioning, content and community for AI and web3 products, so what gets built 
 
 </details>
 
-## 🎓 Education
-
-B.Tech in Computer Science & Engineering at Lovely Professional University. Frankfurt School DeFi Talent Program, Alchemy University blockchain development. 1st place at BlueSprint.
-
 ## 📊 GitHub stats
 
 <div align="center">
