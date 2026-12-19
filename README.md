@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Backend%20%C2%B7%20Blockchain&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Building%20the%20Future&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/priyanshu-mundra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mundrapriyanshu15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -8,23 +8,23 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=AI+engineer+%26+backend+developer;RAG+pipelines+and+LLM+products;Cut+operational+costs+by+70%25;Blockchain+and+DeFi+builder" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=Engineering+the+Edge+%E2%9A%A1+Trader+%F0%9F%93%88+Developer+%E2%9A%99%EF%B8%8F;Building+the+Future+of+AI+Agents;LLMs%2C+Automation+%26+Emerging+Tech;%40CryptoSynHQ" alt="Typing SVG"/>
 
 </div>
 
 ## 👋 Hey, I'm Priyanshu
 
-I build AI systems, backends and blockchain products: retrieval pipelines, reliable services, and the details that make them cost less and break less. I've worked as a Team Lead and SDE II, shipping LLM features with the OpenAI and Anthropic SDKs.
+I build AI agents, automation and trading tools, with a backend and blockchain background: retrieval pipelines, reliable services, and the details that make them cost less and break less. I've worked as a Team Lead and SDE II, shipping LLM features with the OpenAI and Anthropic SDKs.
 
 Before AI took over my work, I spent years in web3: Solidity and Rust smart contracts, DeFi protocols, ERC-20/721/1155 delivery and a Layer 1 chain with its native wallet.
 
 ```ts
 const priyanshu = {
-  role:   "AI Engineer / Backend Developer",
-  focus:  ["RAG and vector search", "LLM apps", "backend systems", "DeFi and smart contracts"],
+  role:   "Developer and Trader, building the future of AI agents",
+  focus:  ["AI agents", "LLMs and automation", "emerging tech", "trading tools", "DeFi and smart contracts"],
   roots:  ["Solidity", "Node.js", "payments", "multi-chain dApps"],
   edu:    "B.Tech CSE, Lovely Professional University",
-  openTo: ["AI engineering", "backend", "web3 x AI"],
+  openTo: ["AI agents", "automation", "web3 x AI"],
 };
 ```
 
@@ -116,7 +116,7 @@ B.Tech in Computer Science & Engineering at Lovely Professional University. Fran
 
 ## 🤝 Let's build something
 
-Always up for AI engineering, backend and web3 x AI work.
+Always up for AI agents, automation, trading tools and web3 x AI work. Find me at **@CryptoSynHQ**.
 
 <div align="center">
 
