@@ -14,14 +14,11 @@
 
 ## 👋 Hey, I'm Priyanshu
 
-I turn AI ideas into production-ready products, from LLM apps and AI agents to secure, scalable backends. 🚀
+I build AI agents, LLM apps and the backends behind them. I've worked as a Team Lead and SDE II, shipping RAG pipelines with the OpenAI and Anthropic SDKs and cutting operational cost by 70%.
 
-I'm an AI, Backend & Blockchain Engineer who also does marketing. Most AI projects never make it past the demo. I build the ones that do, and I help get them seen.
+I also do marketing and growth: positioning, content and community around AI agents, emerging tech and trading, including **@CryptoSynHQ**. I like owning the whole loop, from architecture to launch.
 
-- 🤖 **AI Agents & LLM Apps:** RAG pipelines, automation and AI copilots
-- ⚙️ **Scalable Backends:** Node.js, TypeScript and Python APIs
-- 🔗 **Blockchain:** smart contracts and secure Web3 systems
-- 📣 **Marketing & Growth:** positioning, content and community, including **@CryptoSynHQ**
+Before agents took over my work, I spent years in web3: smart contracts, DeFi protocols and a Layer 1 chain. That's where I picked up the habits I still build with: secure by default, and a bit obsessed with how the product feels to use.
 
 📩 Building something at the intersection of AI, backend, Web3 or marketing? DM me anytime.
 
