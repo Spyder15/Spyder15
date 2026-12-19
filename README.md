@@ -32,12 +32,6 @@ const priyanshu = {
 };
 ```
 
-## 💼 Experience
-
-- **Software Development Engineer II, Cloudify** (Dec 2025 to Jun 2026): AI client apps, RAG pipelines, and a **70% cut in operational cost** by moving to self-hosted infrastructure
-- **Team Lead / AI Engineer, Giichi IT Solution** (2024 to 2025): LLM features, RAG and vector search, embedding pipelines, **+30% processing efficiency**
-- **Senior Software Engineer, AI & Backend, PlutoPe** (2022 to 2023): transaction APIs at **99.9% uptime** and the serving layer for AI features
-
 ## 🧰 What I work with
 
 <table>
