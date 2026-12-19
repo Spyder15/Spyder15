@@ -115,28 +115,6 @@ Positioning, content and community for AI and web3 products, so what gets built 
 </tr>
 </table>
 
-## 🚀 Stuff I'm proud of
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Crypto Flow Radar](https://github.com/heymundraa/crypto-flow-radar)** | Binance perps scanner with trend confirmation, an EMA screener, sector flow and fair-value-gap levels | `JavaScript` |
-| **[Qripto](https://github.com/heymundraa/Qripto)** | Scan any UPI QR and pay in USDC. On-chain escrow and staked liquidity providers, merchant gets INR | `Solidity` |
-| **[Nexus Graph](https://github.com/heymundraa/nexus-graph-app)** | Graph-backed expert and collaboration finder on CognoDB (openCypher over Bolt) | `JavaScript` |
-| **ZebraSwap** | DeFi DEX and AMM: liquidity pools, yield and swap logic | `Solidity` |
-| **PolluxChain & Polink Wallet** | Layer 1 architecture and the backend for its native wallet | `Node.js` `Redis` |
-| **AI Customer-Support Chatbot** | LLM assistant with intent handling and context-aware responses | `LLM` `React` |
-| **Google Cloud AI App** | Won *Best Google Cloud Hack* | `Google Cloud` |
-
-<details>
-<summary><b>More builds</b></summary>
-<br/>
-
-- ⛓️ **Web3** NFT Minting Platform (ERC-721/1155, Beacon Proxy), Decentralized Escrow, NFT Certificate, CRONIX Staking dApp
-- 🧠 **AI** JARVIS Virtual Assistant (Electron + Python), ChatGPT Chrome Extension
-- 🛠️ **Backend and tools** Restaurant Management SaaS, Payment Withdrawal Module, Online IDE
-
-</details>
-
 ## 📊 GitHub stats
 
 <div align="center">
