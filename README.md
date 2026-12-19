@@ -118,8 +118,18 @@ Positioning, content and community for AI and web3 products, so what gets built 
 ## 📊 GitHub stats
 
 <div align="center">
+
+<img src="https://img.shields.io/github/followers/heymundraa?style=for-the-badge&logo=github&color=2c5364&label=Followers"/>
+<img src="https://img.shields.io/github/stars/heymundraa?style=for-the-badge&logo=github&color=2c5364&label=Stars"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fheymundraa&query=%24.public_repos&style=for-the-badge&logo=github&color=2c5364&label=Public%20repos"/>
+
+<br/><br/>
+
 <img src="https://github-readme-stats.vercel.app/api?username=heymundraa&show_icons=true&theme=transparent&title_color=4fc3f7&icon_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="GitHub stats" width="49%"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=heymundraa&layout=compact&theme=transparent&title_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="Most used languages" width="49%"/>
+
+<img src="https://streak-stats.demolab.com?user=heymundraa&theme=transparent&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7&sideLabels=9aa5b1&currStreakNum=9aa5b1&sideNums=9aa5b1&dates=6b7683&hide_border=true" alt="GitHub streak" width="70%"/>
+
 </div>
 
 ## 🤝 Let's build something
