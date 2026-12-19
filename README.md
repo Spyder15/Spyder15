@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Marketer%20%C2%B7%20Building%20the%20Future&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Priyanshu%20Mundra&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&stroke=4fc3f7&strokeWidth=1&desc=Engineering%20the%20Edge%20%C2%B7%20Trader%20%C2%B7%20Developer%20%C2%B7%20Marketer%20%C2%B7%20Building%20the%20Future&descAlignY=62&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/priyanshu-mundra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mundrapriyanshu15@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -129,6 +129,14 @@ Positioning, content and community for AI and web3 products, so what gets built 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=heymundraa&layout=compact&theme=transparent&title_color=4fc3f7&text_color=9aa5b1&hide_border=true" alt="Most used languages" width="49%"/>
 
 <img src="https://streak-stats.demolab.com?user=heymundraa&theme=transparent&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7&sideLabels=9aa5b1&currStreakNum=9aa5b1&sideNums=9aa5b1&dates=6b7683&hide_border=true" alt="GitHub streak" width="70%"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=heymundraa&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=heymundraa&bg_color=0f2027&color=4fc3f7&line=4fc3f7&point=ffffff&area=true&area_color=2c5364&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="Contribution activity" width="100%"/>
 
 </div>
 
