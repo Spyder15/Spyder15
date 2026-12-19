@@ -14,9 +14,27 @@
 
 ## 👋 Hey, I'm Priyanshu
 
-I build AI agents, automation and trading tools, with a backend and blockchain background: retrieval pipelines, reliable services, and the details that make them cost less and break less. I've worked as a Team Lead and SDE II, shipping LLM features with the OpenAI and Anthropic SDKs.
+I turn AI ideas into production-ready products, from LLM apps and AI agents to secure, scalable backends. 🚀
 
-Before AI took over my work, I spent years in web3: Solidity and Rust smart contracts, DeFi protocols, ERC-20/721/1155 delivery and a Layer 1 chain with its native wallet.
+Hi, I'm **Priyanshu Mundra**, an AI, Backend & Blockchain Engineer.
+Most AI projects never make it past the demo. I build the ones that do: intelligent systems that are fast, secure and ready for real users from day one.
+
+**What I build**
+
+- 🤖 **AI Agents & LLM Apps:** RAG pipelines, automation workflows and AI copilots that solve real business problems
+- ⚙️ **Scalable Backends:** high-performance APIs and distributed systems with Node.js, TypeScript and Python
+- 🔗 **Blockchain Infrastructure:** smart contracts and secure Web3 systems
+- ☁️ **Cloud & DevOps:** system design and deployment that scales with you
+
+**Why work with me**
+
+- ✔ End-to-end ownership, from architecture to deployment
+- ✔ Security, performance and clean code come first
+- ✔ I talk business outcomes, not just tech jargon
+
+I also share insights on AI agents, emerging tech and what's next in the industry. Follow along if that's your thing.
+
+📩 Building something at the intersection of AI, backend or Web3? Let's talk. DM me anytime.
 
 ```ts
 const priyanshu = {
